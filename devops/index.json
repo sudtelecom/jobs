@@ -1,0 +1,60 @@
+{
+  "title": "Examen Junior — Administration Système / Réseau / DevOps",
+  "description": "Épreuve pratique complète : Linux, Réseau, Nginx, Zabbix Agent et Docker. Entreprise fictive MediConnect.",
+  "difficulty": "beginner",
+  "time": "90",
+  "details": {
+    "steps": [
+      {
+        "title": "P1.1 — Utilisateurs et permissions",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      },
+      {
+        "title": "P1.2 — Script Bash et cron",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "P1.3 — Logs et fail2ban",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      },
+      {
+        "title": "P2.1 — Pare-feu avec ufw",
+        "text": "step4/text.md",
+        "verify": "step4/verify.sh"
+      },
+      {
+        "title": "P2.2 — Nginx en reverse proxy",
+        "text": "step5/text.md",
+        "verify": "step5/verify.sh"
+      },
+      {
+        "title": "P3 — Zabbix Agent",
+        "text": "step6/text.md",
+        "verify": "step6/verify.sh"
+      },
+      {
+        "title": "P4.1 — Docker et Dockerfile",
+        "text": "step7/text.md",
+        "verify": "step7/verify.sh"
+      },
+      {
+        "title": "P4.2 — Docker Compose",
+        "text": "step8/text.md",
+        "verify": "step8/verify.sh"
+      }
+    ],
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu:2204"
+  }
+}
